@@ -2,6 +2,8 @@ import pandas as pd
 from tkinter import ttk
 from customtkinter import *
 
+import utils.transport
+import utils.session
 def ddd():
     def bold_heading(style_name):
         bold_font = CTkFont(weight='bold')
